@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="Chess.css">
+    <script defer src="GameMenu.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grandmaster Chess</title>
+</head>
+<body class="body-bg">
+    <div id="main-menu" class="main-card">
+        <h1 class="game-title">Grandmaster Chess</h1>
+        <button id="play-now-btn" class="play-btn">Play Now</button>
+    </div>
+
+    <div id="game-setup" class="main-card hidden">
+        <div class="mode-selection mb-6">
+             <label>
+                <input type="radio" name="gameMode" value="friend" checked>
+                <span>The Thinker's Duel</span>
+             </label>
+        </div>
+
+        <div class="name-input mb-4">
+            <label for="playerName1" class="block text-lg mb-2">First player:</label>
+            <input type="text" id="playerName1" placeholder="Enter first player's name" class="w-full p-3 rounded-md border border-gray-300 bg-gray-50 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500">
+        </div>
+
+        <div id="player2-name-input-container" class="name-input player2-name-input hidden">
+            <label for="playerName2" class="block text-lg mb-2">Second player:</label>
+            <input type="text" id="playerName2" placeholder="Enter second player's name" class="w-full p-3 rounded-md border border-gray-300 bg-gray-50 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500">
+        </div>
+
+        <button id="start-game-btn" class="play-btn mt-8">Start Game</button>
+    </div>
+
+    <div id="message-box" class="message-box hidden">
+        <div class="message-content">
+            <p id="message-text"></p>
+            <button id="message-ok-btn" class="play-btn message-ok-btn">OK</button>
+        </div>
+    </div>
+</body>
+</html>

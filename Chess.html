@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script defer src="Chess.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grandmaster Chess Board</title>
+    <link rel="stylesheet" href="Chess.css">
+</head>
+<body class="body-bg">
+    <div class="game-container">
+        <div class="player-info-sidebar">
+            <div class="player-card">
+                <h3 id="player2-name">Player 2 (Black)</h3>
+                <p id = "player2-timer">Time: 00:00</p>
+            </div>
+            <div class="game-status">
+                <p id="game-message">White to move</p>
+            </div>
+            <div class="player-card">
+                <h3 id="player1-name">Player 1 (White)</h3>
+                <p id = "player1-timer">Time: 00:00</p>
+            </div>
+            <div class="game-controls">
+                <button id = "reset-btn" class="game-btn">Reset Game</button>
+                <button id = "resign-btn" class="game-btn">Resign</button>
+            </div>
+        </div>
+
+        <div class="board-wrapper">
+            <div class="coord-left">
+                <span>8</span><span>7</span><span>6</span><span>5</span>
+                <span>4</span><span>3</span><span>2</span><span>1</span>
+            </div>
+
+            <div class="coord-bottom">
+                <span>a</span><span>b</span><span>c</span><span>d</span>
+                <span>e</span><span>f</span><span>g</span><span>h</span>
+            </div>
+
+            <div id="chess-board" class="chess-board"></div>
+        </div>
+    </div>
+</body>
+</html>
